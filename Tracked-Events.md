@@ -2,7 +2,7 @@
 ## Events Tapins
 1. Publish started, succeeded, failed (audience: content authors, marketers, admins)
 1. Login / logout (audience: admins)
-1. Item creation, deletion, saving, moving(allowed templates setting) (audience: content authors, marketers)
+1. Item creation, deletion, moving(allowed templates setting) (audience: content authors, marketers)
 1. User created, deleted (audience: admins)
 1. Role created, deleted (audience: admins)
 1. Package install started, ended (audience: admins)
