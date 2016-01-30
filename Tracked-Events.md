@@ -1,2 +1,2 @@
-1 Publish
-1 Login / logout
+1. Publish
+1. Login / logout
